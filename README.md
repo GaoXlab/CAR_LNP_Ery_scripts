@@ -22,7 +22,7 @@ cd ../3.combination/
 sbatch run.sh
 ```
 
-### 2. Cell Annotation and Differental Analysis (R version 4.3.1)
+### 2. Cell Annotation and Differential Analysis (R version 4.3.1)
 ``` 
 /usr/local/bin/R CMD BATCH 4.annotation.tumor/major_cluster.annotation.r
 /usr/local/bin/R CMD BATCH 4.annotation.spleen/major_cluster.annotation.r
